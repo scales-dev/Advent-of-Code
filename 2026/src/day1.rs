@@ -21,6 +21,7 @@ pub fn solve(input : String) {
   let most_often = sorted_values[0].0 * sorted_values[1].0 * sorted_values[2].0;
   println!("Part 1: {:?}", most_often);
 
+  // "What do you get if you multiply together the three IDs which appear least often?"
   sorted_values.reverse();
   let least_often = sorted_values[0].0 * sorted_values[1].0 * sorted_values[2].0;
   println!("Part 2: {:?}", least_often);
