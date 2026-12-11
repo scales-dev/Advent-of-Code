@@ -21,6 +21,11 @@ fn main() {
 
   // https://doc.rust-lang.org/std/path/struct.Path.html
   let path: PathBuf = Path::new(&args[1]).join(args[2].clone() + ".txt");
+  if !path.exists() {
+    println!("Wrong path to inputs, sorry :pensive:.");
+    return;
+  }
+
   // https://doc.rust-lang.org/book/ch12-02-reading-a-file.html
   let contents: String = fs::read_to_string(path)
     .expect("Failed to read file :pensive:");
@@ -30,6 +35,8 @@ fn main() {
     1 => {
       day1::solve(contents);
     }
-    _ => {}
+    _ => {
+      println!("Not a valid day! grow up.");
+    }
   }
 }
