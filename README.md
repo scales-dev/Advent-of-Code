@@ -3,9 +3,16 @@ My solutions to the yearly [advent of code](https://adventofcode.com/2026/)'s.
 
 # 2026
 ## Usage
-`git clone https://github.com/scales-dev/advent-of-code.git`
-`cd advent-of-code/2026`
-`cargo run -- [day] [input]`
+```bash
+git clone https://github.com/scales-dev/advent-of-code.git
+```
+```bash
+cd advent-of-code/2026
+```
+```bash
+cargo run -- [input folder] [day]
+```
+(Where the input folder contains files named "1.txt", "2.txt", etc. and day is an integer)
 
 ## Notes
 - This is one of my first times using Rust, which you can probably tell from my code...
